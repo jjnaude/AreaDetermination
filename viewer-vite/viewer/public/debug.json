@@ -1,0 +1,1061 @@
+{
+  "format_version": "1.1",
+  "metadata": {
+    "problem_name": "debug",
+    "creation_time": "2025-10-06T12:00:45.465955",
+    "num_cameras": 1,
+    "num_ground_correspondences": 3,
+    "num_image_correspondences": 0,
+    "description": "Converted from viewer-vite/viewer/public/6DOF.csv. GPS-based initial poses from RTK/PPK survey.",
+    "source_file": "viewer-vite/viewer/public/6DOF.csv",
+    "last_modified": "2025-10-07T07:36:01.526004"
+  },
+  "poses_axis_angle": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      3.1420154571533203,
+      0,
+      0
+    ]
+  ],
+  "poses_forward_up": [
+    {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "orientation": {
+        "forward": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          0,
+          -1,
+          0
+        ]
+      }
+    }
+  ],
+  "ground_correspondences": [
+    {
+      "world_point": [
+        0,
+        0,
+        -100
+      ],
+      "image_index": 0,
+      "pixel": [
+        3168,
+        4752
+      ],
+      "confidence": 1
+    },
+    {
+      "world_point": [
+        0,
+        36,
+        -100
+      ],
+      "image_index": 0,
+      "pixel": [
+        3168,
+        0
+      ],
+      "confidence": 1
+    },
+    {
+      "world_point": [
+        24,
+        0,
+        -100
+      ],
+      "image_index": 0,
+      "pixel": [
+        6336,
+        4752
+      ],
+      "confidence": 1
+    }
+  ],
+  "image_correspondences": [],
+  "image_paths": [
+    "Sango_L_B__08206_D3_04092024.JPG"
+  ],
+  "overlapping_pairs": [],
+  "optimization_history": [
+    {
+      "timestamp": "2025-10-06T12:24:53.421825",
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 8498918.0,
+        "position": 65.08837890625,
+        "orientation": 86.28248596191406,
+        "ground_correspondence": 8498767.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 99.81002187728882
+      }
+    },
+    {
+      "timestamp": "2025-10-06T12:25:49.860526",
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 54608.4609375,
+        "position": 19.560344696044922,
+        "orientation": 65.2148666381836,
+        "ground_correspondence": 54523.6875,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 23.823416471481323
+      }
+    },
+    {
+      "timestamp": "2025-10-06T12:44:43.911097",
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 10000
+      },
+      "losses": {
+        "total": 1428.3369140625,
+        "position": 122.57792663574219,
+        "orientation": 14.540292739868164,
+        "ground_correspondence": 1291.2186279296875,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 10000,
+        "computation_time_seconds": 509.92477917671204
+      }
+    },
+    {
+      "timestamp": "2025-10-06T12:49:21.395418",
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 10000
+      },
+      "losses": {
+        "total": 1290.5380859375,
+        "position": 0.0024651389103382826,
+        "orientation": 0.00021167741215322167,
+        "ground_correspondence": 1290.535400390625,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0,
+        "focal_length": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 10000,
+        "computation_time_seconds": 194.5605058670044
+      }
+    },
+    {
+      "timestamp": "2025-10-06T13:06:06.659540",
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 10000
+      },
+      "losses": {
+        "total": 1290.5213623046875,
+        "position": 0.00012499475269578397,
+        "orientation": 1.003776014840696e-05,
+        "ground_correspondence": 1290.521240234375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 10000,
+        "computation_time_seconds": 218.74006581306458
+      }
+    },
+    {
+      "timestamp": "2025-10-06T13:31:42.553180",
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 100
+      },
+      "losses": {
+        "total": 1290.5130615234375,
+        "position": 6.045526106390753e-07,
+        "orientation": 7.088971187840798e-08,
+        "ground_correspondence": 1290.5130615234375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 100,
+        "computation_time_seconds": 4.227970838546753
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 100
+      },
+      "losses": {
+        "total": 1290.5621337890625,
+        "position": 5.418777391241747e-07,
+        "orientation": 5.6668852721486473e-08,
+        "ground_correspondence": 1290.5621337890625,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 100,
+        "computation_time_seconds": 4.781031847000122
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 100
+      },
+      "losses": {
+        "total": 1290.578369140625,
+        "position": 3.921498716863425e-07,
+        "orientation": 7.919506117559649e-08,
+        "ground_correspondence": 1290.578369140625,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 100,
+        "computation_time_seconds": 3.3944766521453857
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 100
+      },
+      "losses": {
+        "total": 1290.5234375,
+        "position": 3.7083958659422933e-07,
+        "orientation": 4.0108716348186135e-08,
+        "ground_correspondence": 1290.5234375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 100,
+        "computation_time_seconds": 4.89220666885376
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 100
+      },
+      "losses": {
+        "total": 10821620.0,
+        "position": 2.1373050212860107,
+        "orientation": 2.0182929039001465,
+        "ground_correspondence": 10821616.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 100,
+        "computation_time_seconds": 19.272936582565308
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 14232.2314453125,
+        "position": 11.094947814941406,
+        "orientation": 4.730133056640625,
+        "ground_correspondence": 14216.40625,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 20.58909320831299
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 1307.8031005859375,
+        "position": 15.91109561920166,
+        "orientation": 1.2693819999694824,
+        "ground_correspondence": 1290.6226806640625,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 21.00239086151123
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 1290.5316162109375,
+        "position": 0.0002935136726591736,
+        "orientation": 1.853640060289763e-05,
+        "ground_correspondence": 1290.53125,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 21.091779232025146
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 29487574.0,
+        "position": 148.10215759277344,
+        "orientation": 0.0,
+        "ground_correspondence": 29487426.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 17.244800806045532
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 26735664.0,
+        "position": 186.86587524414062,
+        "orientation": 160.19876098632812,
+        "ground_correspondence": 26735316.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 57.50082278251648
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 11154303.0,
+        "position": 177.46615600585938,
+        "orientation": 235.34803771972656,
+        "ground_correspondence": 11153890.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 21.49926733970642
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 3391467.5,
+        "position": 138.86569213867188,
+        "orientation": 120.86253356933594,
+        "ground_correspondence": 3391207.75,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 20.51746439933777
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 322458.78125,
+        "position": 274.1918029785156,
+        "orientation": 58.14955139160156,
+        "ground_correspondence": 322126.4375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 20.219741821289062
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 19650.3671875,
+        "position": 118.82672119140625,
+        "orientation": 6.831182956695557,
+        "ground_correspondence": 19524.708984375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 18.84016442298889
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 1327.3843994140625,
+        "position": 28.33236312866211,
+        "orientation": 2.525811195373535,
+        "ground_correspondence": 1296.5262451171875,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 20.870604753494263
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 1290.6009521484375,
+        "position": 0.020039087161421776,
+        "orientation": 0.001582646043971181,
+        "ground_correspondence": 1290.579345703125,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 19.53608512878418
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 76828.203125,
+        "position": 12.686193466186523,
+        "orientation": 11.721898078918457,
+        "ground_correspondence": 76803.796875,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 46.604721784591675
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 1359.6846923828125,
+        "position": 9.730323791503906,
+        "orientation": 3.222851276397705,
+        "ground_correspondence": 1346.7315673828125,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 20.870293140411377
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 1290.7393798828125,
+        "position": 0.2212269902229309,
+        "orientation": 0.01852559484541416,
+        "ground_correspondence": 1290.4996337890625,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 29.265932083129883
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 17801830.0,
+        "position": 96.94889068603516,
+        "orientation": 30.722579956054688,
+        "ground_correspondence": 17801702.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 21.36189842224121
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 83075768.0,
+        "position": 81.63380432128906,
+        "orientation": 33.079872131347656,
+        "ground_correspondence": 83075656.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 19.43555188179016
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1
+      },
+      "losses": {
+        "total": 67164392.0,
+        "position": 0.0,
+        "orientation": 0.0,
+        "ground_correspondence": 67164392.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1,
+        "computation_time_seconds": 23.16480040550232
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 10000.0,
+        "max_iters": 1
+      },
+      "losses": {
+        "total": 66906740.0,
+        "position": 0.0,
+        "orientation": 0.0,
+        "ground_correspondence": 66906740.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1,
+        "computation_time_seconds": 3.0289595127105713
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 10000.0,
+        "max_iters": 1
+      },
+      "losses": {
+        "total": 66650448.0,
+        "position": 0.0,
+        "orientation": 0.0,
+        "ground_correspondence": 66650448.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1,
+        "computation_time_seconds": 2.903939723968506
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 10000
+      },
+      "losses": {
+        "total": 9508.3095703125,
+        "position": 57.15038299560547,
+        "orientation": 548.5111694335938,
+        "ground_correspondence": 8902.6484375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 10000,
+        "computation_time_seconds": 235.92614912986755
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 10000
+      },
+      "losses": {
+        "total": 1315.601806640625,
+        "position": 22.942996978759766,
+        "orientation": 1.9856888055801392,
+        "ground_correspondence": 1290.673095703125,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 10000,
+        "computation_time_seconds": 257.73553824424744
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.01,
+        "pose_position_weight": 1.0,
+        "pose_orientation_weight": 1.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 10000
+      },
+      "losses": {
+        "total": 225873.90625,
+        "position": 4389.146484375,
+        "orientation": 721.322509765625,
+        "ground_correspondence": 220763.4375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 10000,
+        "computation_time_seconds": 183.92319512367249
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.1,
+        "pose_position_weight": 0.0,
+        "pose_orientation_weight": 0.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 1062.2806396484375,
+        "position": 475.36029052734375,
+        "orientation": 69.6039810180664,
+        "ground_correspondence": 1062.2806396484375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 18.813450574874878
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.1,
+        "pose_position_weight": 0.0,
+        "pose_orientation_weight": 0.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 1062.3018798828125,
+        "position": 6.78987589708413e-07,
+        "orientation": 8.680495966473245e-08,
+        "ground_correspondence": 1062.3018798828125,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 39.732295513153076
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.1,
+        "pose_position_weight": 10000.0,
+        "pose_orientation_weight": 0.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 14728041.0,
+        "position": 157.58511352539062,
+        "orientation": 618.5035400390625,
+        "ground_correspondence": 13152190.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 17.570691347122192
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.1,
+        "pose_position_weight": 10000.0,
+        "pose_orientation_weight": 0.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 11675369.0,
+        "position": 109.93639373779297,
+        "orientation": 9.717243194580078,
+        "ground_correspondence": 10576005.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 18.599322080612183
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.1,
+        "pose_position_weight": 0.0,
+        "pose_orientation_weight": 0.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 60478.1484375,
+        "position": 4379.8896484375,
+        "orientation": 492.632568359375,
+        "ground_correspondence": 60478.1484375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 20.61138677597046
+      }
+    },
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.1,
+        "pose_position_weight": 0.0,
+        "pose_orientation_weight": 0.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 0.13948822021484375,
+        "position": 9.037560812430456e-05,
+        "orientation": 0.00018184416694566607,
+        "ground_correspondence": 0.13948822021484375,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 60.841928005218506
+      }
+    }
+  ],
+  "coordinate_system": {
+    "type": "UTM",
+    "utm_zone": 36,
+    "utm_hemisphere": "S",
+    "epsg_code": 32736,
+    "scene_center": [
+      411776.6875,
+      7769236.5,
+      873.4299926757812
+    ],
+    "notes": "Coordinates relative to scene center for numerical stability"
+  }
+}

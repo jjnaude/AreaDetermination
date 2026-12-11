@@ -1,0 +1,103 @@
+{
+  "format_version": "1.1",
+  "metadata": {
+    "problem_name": "sango_survey",
+    "creation_time": "2025-10-06T12:00:45.465955",
+    "num_cameras": 1,
+    "num_ground_correspondences": 1,
+    "num_image_correspondences": 0,
+    "description": "Converted from viewer-vite/viewer/public/6DOF.csv. GPS-based initial poses from RTK/PPK survey.",
+    "source_file": "viewer-vite/viewer/public/6DOF.csv",
+    "last_modified": "2025-10-07T15:45:48.279133"
+  },
+  "poses_axis_angle": [
+    [
+      -0.01093977876007557,
+      0.21355390548706055,
+      0.3310208022594452,
+      0.09698375314474106,
+      2.943962812423706,
+      -0.9539510011672974
+    ]
+  ],
+  "poses_forward_up": [
+    {
+      "position": [
+        -0.01093977876007557,
+        0.21355390548706055,
+        0.3310208022594452
+      ],
+      "orientation": {
+        "forward": [
+          0.02387089841067791,
+          -0.5870358347892761,
+          -0.8092089295387268
+        ],
+        "up": [
+          0.07352299988269806,
+          0.8082783818244934,
+          -0.5841919779777527
+        ]
+      }
+    }
+  ],
+  "ground_correspondences": [
+    {
+      "world_point": [
+        2.385542169213295,
+        -58.72102379798889,
+        -80.90828061103821
+      ],
+      "image_index": 0,
+      "pixel": [
+        3168,
+        4752
+      ],
+      "confidence": 1
+    }
+  ],
+  "image_correspondences": [],
+  "image_paths": [
+    "Sango_L_B__08206_D3_04092024.JPG"
+  ],
+  "overlapping_pairs": [],
+  "optimization_history": [
+    {
+      "optimizer_parameters": {
+        "optimiser_type": "adam",
+        "lr": 0.1,
+        "pose_position_weight": 0.0,
+        "pose_orientation_weight": 0.0,
+        "ground_corr_weight": 1.0,
+        "img_corr_weight": 1000000.0,
+        "constant_velocity_weight": 1000.0,
+        "max_iters": 1000
+      },
+      "losses": {
+        "total": 0.0,
+        "position": 0.0015529971569776535,
+        "orientation": 0.0002754280576482415,
+        "ground_correspondence": 0.0,
+        "image_correspondence": 0.0,
+        "constant_velocity": 0.0
+      },
+      "convergence_info": {
+        "converged": true,
+        "num_iterations": 1000,
+        "computation_time_seconds": 13.60478687286377
+      }
+    }
+  ],
+  "coordinate_system": {
+    "type": "UTM",
+    "utm_zone": 36,
+    "utm_hemisphere": "S",
+    "epsg_code": 32736,
+    "scene_center": [
+      411776.6875,
+      7769236.5,
+      873.4299926757812
+    ],
+    "notes": "Coordinates relative to scene center for numerical stability"
+  }
+}

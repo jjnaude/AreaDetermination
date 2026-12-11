@@ -1,0 +1,178 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Header */
+.header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.controls label {
+    font-weight: 500;
+}
+
+.controls select {
+    padding: 0.5rem;
+    border: none;
+    border-radius: 4px;
+    background-color: white;
+    color: #333;
+    font-size: 0.9rem;
+    min-width: 200px;
+}
+
+.controls button {
+    padding: 0.5rem 1rem;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.controls button:hover {
+    background-color: #2980b9;
+}
+
+/* Main content */
+.main-content {
+    display: flex;
+    flex: 1;
+    gap: 1rem;
+    padding: 1rem;
+    overflow: hidden;
+}
+
+/* Panes */
+.pane {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.pane h2 {
+    background-color: #34495e;
+    color: white;
+    padding: 0.75rem 1rem;
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Leaflet pane */
+.leaflet-pane {
+    flex: 1;
+    position: relative;
+}
+
+.leaflet-container {
+    height: 100%;
+    width: 100%;
+}
+
+/* Cesium pane */
+.cesium-pane {
+    position: relative;
+}
+
+.cesium-container {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+}
+
+.cesium-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 0.75rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+
+.cesium-info div {
+    margin-bottom: 0.25rem;
+}
+
+.cesium-info div:last-child {
+    margin-bottom: 0;
+}
+
+/* Footer */
+.footer {
+    background-color: #34495e;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-top: 1px solid #2c3e50;
+}
+
+.status {
+    font-style: italic;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    .controls {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .controls select {
+        min-width: 100%;
+    }
+}
+

@@ -1,0 +1,41 @@
+{
+  "problem_name": "test_problem",
+  "optimization_parameters": {
+    "optimiser_type": "adam",
+    "lr": 0.01,
+    "pose_position_weight": 1.0,
+    "pose_orientation_weight": 1.0,
+    "ground_corr_weight": 1.0,
+    "img_corr_weight": 1000000.0,
+    "max_iters": 16000
+  },
+  "losses": {
+    "true_total": 276.5115661621094,
+    "true_position": 6.089783668518066,
+    "true_orientation": 7.376956462860107,
+    "true_ground": 5.22339391708374,
+    "true_image": 0.00025782143347896636,
+    "true_constant_velocity": 1.0800249583553523e-12,
+    "recovered_total": 216.74400329589844,
+    "recovered_position": 5.367968559265137,
+    "recovered_orientation": 7.512056350708008,
+    "recovered_ground": 9.325342178344727,
+    "recovered_image": 0.0001935470208991319,
+    "recovered_constant_velocity": 0.0009916129056364298
+  },
+  "footprint_analysis": {
+    "true_area": 625037.7179082467,
+    "nominal_area": 552198.5870254063,
+    "recovered_area": 626642.176296832,
+    "iou_true_recovered": 0.9943724598376913,
+    "iou_true_nominal": 0.8674185806670404
+  },
+  "position_errors": {
+    "nominal_median": 21.022982138846817,
+    "nominal_mean": 37.41973209447228,
+    "nominal_max": 165.8622682209498,
+    "recovered_median": 1.2131639118041793,
+    "recovered_mean": 1.307957812077119,
+    "recovered_max": 3.856325732857049
+  }
+}

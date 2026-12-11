@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sango Aerial Image Viewer</title>
+    <script src="https://cesium.com/downloads/cesiumjs/releases/1.111/Build/Cesium/Cesium.js"></script>
+    <link href="https://cesium.com/downloads/cesiumjs/releases/1.111/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Sango Aerial Image Viewer</h1>
+            <div class="controls">
+                <label for="imageSelect">Select Image:</label>
+                <select id="imageSelect">
+                    <option value="">Loading images...</option>
+                </select>
+                <button id="refreshViewer">Refresh Cesium View</button>
+            </div>
+        </div>
+
+        <!-- Main content area -->
+        <div class="main-content">
+            <!-- Left pane: Aerial Image -->
+            <div class="pane aerial-pane">
+                <h2>Aerial Image</h2>
+                <div class="image-container">
+                    <img id="aerialImage" src="" alt="Aerial Image">
+                    <div class="image-info">
+                        <div id="imageName">No image selected</div>
+                        <div id="imageGPS">GPS: Loading...</div>
+                        <div id="imageDimensions">Dimensions: Loading...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right pane: CesiumJS Synthetic View -->
+            <div class="pane cesium-pane">
+                <h2>CesiumJS Synthetic View</h2>
+                <div id="cesiumContainer"></div>
+                <div class="cesium-info">
+                    <div id="cesiumPosition">Camera Position: Loading...</div>
+                    <div id="cesiumHeight">Height: Loading...</div>
+                    <div id="cesiumTerrain">Terrain: Loading...</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer with status -->
+        <div class="footer">
+            <div id="status">Ready</div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+

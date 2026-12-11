@@ -1,0 +1,11 @@
+python-dotenv
+numpy
+pyproj
+scipy
+elevation
+rasterio
+opencv-python
+utm
+matplotlib
+torch
+shapely 

@@ -1,0 +1,8 @@
+Debugging notes
+
+set up a test scenario with a single camera and three ground control points. 
+Ground control points lie in a plane with 
+ - Point 0 at the center of the view. Directly below camera. Offset by a nominal 100m.
+ - Point 1 positioned to be at the top edge. Offset from point 0 in a northerly direction. 18/50 = offset/100. offset = 36m.
+ - Point 2 poitioned to be at the right edge. Offset from point 0 in a easterly direction. 12/50 = offset/100. offset = 24m.
+

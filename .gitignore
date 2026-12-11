@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venvbash/
+venv/
+.pytest_cache/
+
+# Node / build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Tool artifacts
+.playwright-mcp/
+
+# Large survey data (kept local only)
+viewer-vite/viewer/public/images/
+viewer-vite/viewer/public/last_transect_problem2.json
+viewer-vite/viewer/public/last_transect_problem2 copy.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Local secrets (Cesium Ion token)
+*.local
+viewer/config.js

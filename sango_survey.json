@@ -1,0 +1,95 @@
+{
+  "format_version": "1.0",
+  "metadata": {
+    "problem_name": "sango_survey",
+    "creation_time": "2025-10-06T12:00:45.465955",
+    "num_cameras": 1,
+    "num_ground_correspondences": 4,
+    "num_image_correspondences": 0,
+    "description": "Converted from viewer-vite/viewer/public/6DOF.csv. GPS-based initial poses from RTK/PPK survey.",
+    "source_file": "viewer-vite/viewer/public/6DOF.csv",
+    "last_modified": "2025-10-07T16:31:41.725793"
+  },
+  "poses": [
+    [
+      0,
+      0,
+      0,
+      0,
+      -1.5707963267948966,
+      0
+    ]
+  ],
+  "ground_truth_poses": null,
+  "image_paths": [
+    "Sango_L_B__08206_D3_04092024.JPG"
+  ],
+  "ground_correspondences": [
+    {
+      "world_point": [
+        -163.6562167275697,
+        -381.91933393198997,
+        -337.9421525097456
+      ],
+      "image_index": 0,
+      "pixel": [
+        5246,
+        2171
+      ],
+      "confidence": 1
+    },
+    {
+      "world_point": [
+        -4.149351196538191,
+        -218.394303008914,
+        -337.87654872672306
+      ],
+      "image_index": 0,
+      "pixel": [
+        934,
+        6108.025033288948
+      ],
+      "confidence": 1
+    },
+    {
+      "world_point": [
+        -140.44115381670417,
+        -129.79500240460038,
+        -334.5065565907321
+      ],
+      "image_index": 0,
+      "pixel": [
+        5972,
+        8616
+      ],
+      "confidence": 1
+    },
+    {
+      "world_point": [
+        -151.98070507193916,
+        -195.07926847971976,
+        -334.9197303890711
+      ],
+      "image_index": 0,
+      "pixel": [
+        5931.5,
+        6502.5
+      ],
+      "confidence": 1
+    }
+  ],
+  "image_correspondences": [],
+  "coordinate_system": {
+    "type": "UTM",
+    "utm_zone": 36,
+    "utm_hemisphere": "S",
+    "epsg_code": 32736,
+    "scene_center": [
+      411776.6875,
+      7769236.5,
+      873.4299926757812
+    ],
+    "notes": "Coordinates relative to scene center for numerical stability"
+  },
+  "overlapping_pairs": []
+}
